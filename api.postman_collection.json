@@ -1,0 +1,65 @@
+
+{
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJUb255IFN0YXJrIiwidXNlcl9pZCI6MywiZXhwIjoxNzU2OTg4NDE3fQ.y6A--H-PpY8l4vUF4oDCFM4Ff-YFTTqn5tlzLtJvobw",
+    "token_type": "bearer"
+}
+
+{
+    "posts": [
+        {
+            "title": "second post",
+            "content": "this is the second post to test api new fast api is good.",
+            "id": 2,
+            "user_id": 2,
+            "created_at": "2025-09-04T04:14:32.712507Z",
+            "updated_at": null,
+            "author": {
+                "username": "bhaskar",
+                "id": 2,
+                "created_at": "2025-09-03T19:50:13.478764Z"
+            },
+            "likes_count": 1,
+            "comments_count": 2
+        }
+    ],
+    "total": 1,
+    "skip": 0,
+    "limit": 10
+}
+
+
+{
+  "title": "Tony stark Lagacy left",
+  "content": "I'm iron man aka Tony stark ceo of stark industry",
+  "id": 3,
+  "user_id": 3,
+  "created_at": "2025-09-04T06:41:58.409097Z",
+  "updated_at": null,
+  "author": {
+    "username": "Tony Stark",
+    "id": 3,
+    "created_at": "2025-09-04T06:10:13.898012Z"
+  },
+  "likes_count": 1,
+  "comments_count": 1
+}
+
+{
+  "content": "Nice flex",
+  "id": 3,
+  "post_id": 3,
+  "user_id": 2,
+  "created_at": "2025-09-04T06:44:12.301036Z",
+  "author": {
+    "username": "bhaskar",
+    "id": 2,
+    "created_at": "2025-09-03T19:50:13.478764Z"
+  }
+}
+
+
+{
+  "liked": true,
+  "likes_count": 1,
+  "message": "Post liked successfully"
+}
